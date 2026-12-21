@@ -1,11 +1,30 @@
-# Attribution
+# Attribution and Licensing
 
-Cocktail includes icons derived from [COSMIC Icons](https://github.com/pop-os/cosmic-icons), originally created by [System76](https://system76.com/).
+Cocktail incorporates icons and visual assets from various third-party projects and sources.
 
-The original COSMIC icons are licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+### COSMIC Icons
+
+Certain icons are derived from [COSMIC Icons](https://github.com/pop-os/cosmic-icons), developed by System76.
+
+The original icon assets are licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Some icons have been modified, recolored, redesigned, or adapted for Cocktail.
 
-Under the CC BY-SA 4.0 compatibility provision, adaptations may be distributed under GNU GPL version 3.0 (GPL-3.0).
+Attribution:
+"Cosmic Icons" by System76, licensed under CC BY-SA 4.0.
 
-Cocktail is an independent project and is not affiliated with or endorsed by System76 or the COSMIC project.
+### Programming Language and Brand Icons
+
+Certain programming language logos and brand icons are sourced from [theSVG](https://thesvg.org/).
+
+These assets remain subject to their respective original licenses, copyright notices, and trademark guidelines.
+
+Cocktail does not claim ownership of third-party logos, trademarks, or brand identities.
+
+### General Notice
+
+Unless explicitly stated otherwise, third-party assets retain their respective original licensing terms.
+
+The inclusion of an asset in Cocktail does not imply endorsement or affiliation with its original creator or brand.
+
+For licensing information, refer to the respective original projects and asset owners.
