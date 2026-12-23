@@ -13,9 +13,9 @@ Some icons have been modified, recolored, redesigned, or adapted for Cocktail.
 Attribution:
 "Cosmic Icons" by System76, licensed under CC BY-SA 4.0.
 
-### Programming Language and Brand Icons
+### Other Icons
 
-Certain programming language logos and brand icons are sourced from [theSVG](https://thesvg.org/).
+Certain programming language logos and brand icons are sourced from [theSVG](https://thesvg.org/) and [SVG Repo](https://www.svgrepo.com).
 
 These assets remain subject to their respective original licenses, copyright notices, and trademark guidelines.
 
