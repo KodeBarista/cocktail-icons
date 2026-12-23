@@ -29,16 +29,7 @@ Cocktail is a scalable icon theme. To install it manually:
 
 3. Select **Cocktail** as your icon theme in your desktop environment's appearance settings.
 
-## Credits and Attribution
-
-Cocktail builds upon the work of several open-source projects and their contributors:
-
-- **[System76 – COSMIC Icons](https://github.com/pop-os/cosmic-icons):** Original icon theme and foundational designs.
-- **[theSVG](https://thesvg.org/):** Source of programming language and technology logos.
-
-Third-party assets remain subject to their respective licenses and trademark guidelines. See [ATTRIBUTION.md](ATTRIBUTION.md) for additional information.
-
-## Licensing
+## Attribution and Licensing
 
 See [COPYING](COPYING), [LICENSE](LICENSE), and [ATTRIBUTION.md](ATTRIBUTION.md) for licensing and attribution information.
 
